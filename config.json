@@ -1,0 +1,12 @@
+{
+  "pitch_threshold": 0.62,
+  "blink_cutoff": 0.50,
+  "phone_hold_delay_sec": 1.2,
+  "sleep_delay_sec": 5.0,
+  "alert_cooldown_sec": 5.0,
+  "phone_confidence": 0.40,
+  "messages": {
+    "phone": "Hey! Put your phone down and go back to studying!",
+    "sleep": "Wake up! Eyes open, back to work!"
+  }
+}
